@@ -1,6 +1,9 @@
 <p align="center"><img src=".github/hero.svg" alt="kms-operator" width="880"></p>
 
 # k8-operator
+
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/kms-operator&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/kms-operator&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/kms-operator&ref=main&action=deploy)
+
 // TODO
 
 ## Description
