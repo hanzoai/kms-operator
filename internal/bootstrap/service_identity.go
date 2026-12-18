@@ -6,7 +6,7 @@
 //
 // The canonical algorithm lives at ~/work/lux/keys/service_identity.go.
 // We do NOT import the upstream package because its sibling files
-// (keys.go, upgrade_keys.go) pull github.com/luxfi/crypto/bls which
+// (keys.go, upgrade_keys.go) pull lux.network/crypto/bls which
 // transitively requires github.com/supranational/blst — a cgo module
 // whose blst.h header is left outside the imported package directory
 // and is therefore stripped by `go mod vendor`. The Dockerfile builds
@@ -36,10 +36,10 @@ import (
 	"fmt"
 	"strings"
 
-	mldsa "github.com/luxfi/crypto/mldsa"
-	bip32 "github.com/luxfi/go-bip32"
-	bip39 "github.com/luxfi/go-bip39"
-	"github.com/luxfi/ids"
+	mldsa "lux.network/crypto/mldsa"
+	bip32 "lux.network/go-bip32"
+	bip39 "lux.network/go-bip39"
+	"lux.network/ids"
 	"golang.org/x/crypto/hkdf"
 	"golang.org/x/crypto/sha3"
 )

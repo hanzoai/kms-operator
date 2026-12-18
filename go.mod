@@ -6,21 +6,21 @@ require (
 	github.com/Masterminds/sprig/v3 v3.3.0
 	github.com/aws/smithy-go v1.24.2
 	github.com/go-logr/logr v1.4.3
-	github.com/google/uuid v1.6.0
+	github.com/google/uuid v1.6.1-0.20241114170450-2d3c2a9cc518
 	github.com/lestrrat-go/jwx/v2 v2.1.6
-	github.com/luxfi/crypto v1.20.5
-	github.com/luxfi/go-bip32 v1.1.0
-	github.com/luxfi/go-bip39 v1.2.0
-	github.com/luxfi/ids v1.3.2
-	github.com/luxfi/kms v1.12.26
 	github.com/onsi/ginkgo/v2 v2.28.1
 	github.com/onsi/gomega v1.39.1
 	github.com/sethvargo/go-password v0.3.1
-	golang.org/x/crypto v0.52.0
+	golang.org/x/crypto v0.53.0
 	gopkg.in/yaml.v3 v3.0.1
 	k8s.io/api v0.35.3
 	k8s.io/apimachinery v0.35.3
 	k8s.io/client-go v0.35.3
+	lux.network/crypto v1.20.18
+	lux.network/go-bip32 v1.1.3
+	lux.network/go-bip39 v1.2.2
+	lux.network/ids v1.3.6
+	lux.network/kms v1.12.29
 	sigs.k8s.io/controller-runtime v0.23.3
 	software.sslmate.com/src/go-pkcs12 v0.7.0
 )
@@ -68,10 +68,6 @@ require (
 	github.com/lestrrat-go/httprc v1.0.6 // indirect
 	github.com/lestrrat-go/iter v1.0.2 // indirect
 	github.com/lestrrat-go/option v1.0.1 // indirect
-	github.com/luxfi/accel v1.2.4 // indirect
-	github.com/luxfi/mdns v0.1.1 // indirect
-	github.com/luxfi/mock v0.1.1 // indirect
-	github.com/luxfi/zap v1.2.6 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
 	github.com/mitchellh/copystructure v1.2.0 // indirect
 	github.com/mitchellh/reflectwalk v1.0.2 // indirect
@@ -97,10 +93,10 @@ require (
 	golang.org/x/mod v0.36.0 // indirect
 	golang.org/x/net v0.55.0 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
-	golang.org/x/sync v0.20.0 // indirect
-	golang.org/x/sys v0.45.0 // indirect
-	golang.org/x/term v0.43.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
+	golang.org/x/sys v0.47.0 // indirect
+	golang.org/x/term v0.44.0 // indirect
+	golang.org/x/text v0.38.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 	golang.org/x/tools v0.45.0 // indirect
 	gomodules.xyz/jsonpatch/v2 v2.5.0 // indirect
@@ -111,6 +107,10 @@ require (
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260330154417-16be699c7b31 // indirect
 	k8s.io/utils v0.0.0-20260319190234-28399d86e0b5 // indirect
+	lux.network/accel v1.3.4 // indirect
+	lux.network/mdns v0.2.2 // indirect
+	lux.network/mock v0.2.1 // indirect
+	lux.network/zap v1.2.13 // indirect
 	sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
 	sigs.k8s.io/structured-merge-diff/v6 v6.3.2 // indirect

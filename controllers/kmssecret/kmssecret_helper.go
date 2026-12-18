@@ -14,7 +14,7 @@
 //   - service-token / service-account auth (no canonical surface).
 //   - kubernetes/AWS IAM/Azure/GCP machine-identity auth (no canonical
 //     surface — restore only when kmsd grows the routes).
-//   - github.com/luxfi/kms-go SDK dep.
+//   - lux.network/kms-go SDK dep.
 package controllers
 
 import (

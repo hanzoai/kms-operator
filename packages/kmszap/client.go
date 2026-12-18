@@ -45,7 +45,7 @@ import (
 	"time"
 
 	"github.com/hanzoai/kms-operator/packages/kmsapi"
-	"github.com/luxfi/kms/pkg/zapclient"
+	"lux.network/kms/pkg/zapclient"
 )
 
 // Client wraps a long-lived *zapclient.Client and exposes the
