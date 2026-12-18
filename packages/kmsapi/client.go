@@ -123,7 +123,11 @@ type Config struct {
 
 // New constructs a Client. cfg may be a zero value.
 func New(cfg Config) (*Client, error) {
-	tlsCfg := &tls.Config{MinVersion: tls.VersionTLS12}
+	tlsCfg := &tls.Config{
+		MinVersion:       tls.VersionTLS13,
+		MaxVersion:       tls.VersionTLS13,
+		CurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519MLKEM768},
+	}
 	if cfg.CACertPEM != "" {
 		pool, err := x509.SystemCertPool()
 		if err != nil || pool == nil {
