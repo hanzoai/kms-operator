@@ -36,12 +36,12 @@ import (
 	"fmt"
 	"strings"
 
+	"golang.org/x/crypto/hkdf"
+	"golang.org/x/crypto/sha3"
 	mldsa "lux.network/crypto/mldsa"
 	bip32 "lux.network/go-bip32"
 	bip39 "lux.network/go-bip39"
 	"lux.network/ids"
-	"golang.org/x/crypto/hkdf"
-	"golang.org/x/crypto/sha3"
 )
 
 // Derivation constants — copied verbatim from luxfi/keys/service_identity.go.

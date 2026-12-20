@@ -19,7 +19,8 @@ import (
 //
 // HTTP: any URL beginning with http:// or https:// (default).
 // ZAP:  any URL beginning with zap:// (direct address) or zap+mdns://
-//       (mDNS discovery).
+//
+//	(mDNS discovery).
 //
 // ZAP requires the operator to register its NodeID in the kmsd ACL
 // (KMS_ZAP_ACL) with the appropriate role + path prefix; misconfigured
